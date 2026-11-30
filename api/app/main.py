@@ -33,6 +33,8 @@ async def lifespan(_: FastAPI):
     init_db()
     with Session(engine) as s:
         seed(s)
+    port = os.getenv("PUBLIC_PORT", os.getenv("PORT", "3000"))
+    print(f"\n  ✅ Annapurna Voice is ready → open http://localhost:{port}\n", flush=True)
     yield
 
 
