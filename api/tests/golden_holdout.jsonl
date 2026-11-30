@@ -1,0 +1,20 @@
+{"id": "h-01", "role": "teacher", "text": "आज पहली कक्षा में 29 और दूसरी में 30 बच्चे हैं", "expect": {"intent": "attendance", "classes": {"1": 29, "2": 30}}}
+{"id": "h-02", "role": "teacher", "text": "teesri 24 chauthi 32 aur paanchvi mein 27", "expect": {"intent": "attendance", "classes": {"3": 24, "4": 32, "5": 27}}}
+{"id": "h-03", "role": "teacher", "text": "सातवीं कक्षा में पैंतीस बच्चे", "expect": {"intent": "attendance", "classes": {"7": 35}}}
+{"id": "h-04", "role": "teacher", "pending": "attendance", "text": "नहीं नहीं, पहली में 27 हैं", "expect": {"intent": "correction", "classes": {"1": 27}}}
+{"id": "h-05", "role": "teacher", "pending": "attendance", "text": "जी हाँ सही है", "expect": {"intent": "confirm"}}
+{"id": "h-06", "role": "teacher", "text": "गेहूं का आटा 40 किलो आया है", "expect": {"intent": "stock_receive", "item": "wheat", "qty_kg": 40}}
+{"id": "h-07", "role": "cook", "text": "मैंने साढ़े छह किलो चावल निकाल लिया", "expect": {"intent": "stock_issue", "item": "rice", "qty_kg": 6.5}}
+{"id": "h-08", "role": "cook", "text": "चना ढाई किलो लिया", "expect": {"intent": "stock_issue", "item": "chana", "qty_kg": 2.5}}
+{"id": "h-09", "role": "cook", "text": "उसके बाद क्या करूं", "expect": {"intent": "next_step"}}
+{"id": "h-10", "role": "teacher", "text": "स्वाद ठीक है, बच्चों को परोस सकते हैं", "expect": {"intent": "tasting", "tasting": "ok"}}
+{"id": "h-11", "role": "cook", "text": "चावल में कीड़े दिख रहे हैं", "expect": {"intent": "tasting", "tasting": "hold"}}
+{"id": "h-12", "role": "cook", "text": "एक भगोना दाल बच गई", "expect": {"intent": "leftover", "dish": "pulse", "qty": 1, "unit": "bhagona"}}
+{"id": "h-13", "role": "cook", "text": "do katori chawal bacha hai", "expect": {"intent": "leftover", "dish": "rice", "qty": 2, "unit": "katori"}}
+{"id": "h-14", "role": "parent", "text": "मेरी बेटी ने कहा आज की खिचड़ी बहुत स्वादिष्ट थी", "expect": {"intent": "feedback", "dish": "main", "sentiment": 1}}
+{"id": "h-15", "role": "parent", "text": "chawal jal gaya tha, bacchon ne nahi khaya", "expect": {"intent": "feedback", "dish": "rice", "issues": ["burnt"], "sentiment": -1}}
+{"id": "h-16", "role": "parent", "text": "दाल फीकी थी", "expect": {"intent": "feedback", "dish": "pulse", "issues": ["bland"]}}
+{"id": "h-17", "role": "parent", "text": "my son had diarrhoea after the meal", "expect": {"intent": "feedback", "danger": ["sick"]}}
+{"id": "h-18", "role": "parent", "stage": 2, "text": "नहीं, उसको भूख लगी थी", "expect": {"intent": "hunger", "hungry": true}}
+{"id": "h-19", "role": "parent", "stage": 2, "text": "हां भरपेट खाया", "expect": {"intent": "hunger", "hungry": false}}
+{"id": "h-20", "role": "teacher", "text": "बच्चे 212 आए आज", "expect": {"intent": "attendance", "stage_totals": {"total": 212}}}

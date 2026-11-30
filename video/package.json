@@ -1,0 +1,7 @@
+{
+  "name": "annapurna-voice-video",
+  "private": true,
+  "type": "module",
+  "description": "Records and edits the 3-minute submission video (see video/README.md).",
+  "dependencies": { "playwright": "1.65.1" }
+}

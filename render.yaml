@@ -1,0 +1,18 @@
+# One-click deploy on Render (Docker web service).
+# Do NOT put key values in this file (it is public). Render asks for each value
+# marked `sync: false` when you create the service — paste your keys there.
+services:
+  - type: web
+    name: annapurna-voice
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY       # value: your Groq key (entered in the Render dashboard)
+        sync: false
+      - key: SARVAM_API_KEY     # value: your Sarvam key (entered in the Render dashboard)
+        sync: false
+      - key: WISPR_API_KEY      # optional
+        sync: false
+      - key: DATA_DIR
+        value: /tmp/annapurna

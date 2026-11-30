@@ -1,0 +1,206 @@
+{
+ "n_hook": {
+  "role": "narrator",
+  "text": "Every school day, India serves a hot meal to eleven crore children, so that they grow up healthy.",
+  "en": "Every school day, India serves a hot meal to eleven crore children, so that they grow up healthy.",
+  "dur": 5.7
+ },
+ "n_questions": {
+  "role": "narrator",
+  "text": "Funds and grain reach every school. But no one can tell how much to cook, whether the children ate it, or whether it was safe.",
+  "en": "Funds and grain reach every school. But no one can tell how much to cook, whether the children ate it, or whether it was safe.",
+  "dur": 7.45
+ },
+ "n_plate": {
+  "role": "narrator",
+  "text": "And nutrition quietly drops. Halve the dal: the plate still looks full, but protein falls below what a growing child needs.",
+  "en": "And nutrition quietly drops. Halve the dal: the plate still looks full, but protein falls below what a growing child needs.",
+  "dur": 7.52
+ },
+ "n_why": {
+  "role": "narrator",
+  "text": "Twenty four lakh cooks run these kitchens. Mostly women, hands always busy, across twenty two languages. Forms were never built for them. Voice is.",
+  "en": "Twenty four lakh cooks run these kitchens. Mostly women, hands always busy, across twenty two languages. Forms were never built for them. Voice is.",
+  "dur": 10.03
+ },
+ "n_solution": {
+  "role": "narrator",
+  "text": "Annapurna Voice turns the kitchen's own voice into the record. Every number is confirmed, every ingredient is checked against the norm, and parents are heard at home.",
+  "en": "Annapurna Voice turns the kitchen's own voice into the record. Every number is confirmed, every ingredient is checked against the norm, and parents are heard at home.",
+  "dur": 9.04
+ },
+ "n_teacher": {
+  "role": "narrator",
+  "text": "First, the teacher takes attendance, just by speaking. Fixing a mistake is one more sentence.",
+  "en": "First, the teacher takes attendance, just by speaking. Fixing a mistake is one more sentence.",
+  "dur": 5.9
+ },
+ "n_kitchen": {
+  "role": "narrator",
+  "text": "The moment she confirms, the cook gets exact quantities.",
+  "en": "The moment she confirms, the cook gets exact quantities.",
+  "dur": 3.47
+ },
+ "n_dal": {
+  "role": "narrator",
+  "text": "Now, watch what happens if she takes out less dal.",
+  "en": "Now, watch what happens if she takes out less dal.",
+  "dur": 3.16
+ },
+ "n_leftover": {
+  "role": "narrator",
+  "text": "After lunch, one sentence tells us how much the children really ate.",
+  "en": "After lunch, one sentence tells us how much the children really ate.",
+  "dur": 3.92
+ },
+ "n_calls": {
+  "role": "narrator",
+  "text": "In the evening, Annapurna calls a few parents at random. Children tell the truth at home.",
+  "en": "In the evening, Annapurna calls a few parents at random. Children tell the truth at home.",
+  "dur": 4.68
+ },
+ "n_dash": {
+  "role": "narrator",
+  "text": "By night, the head teacher sees what happened, and exactly what to fix.",
+  "en": "By night, the head teacher sees what happened, and exactly what to fix.",
+  "dur": 4.44
+ },
+ "n_impact": {
+  "role": "narrator",
+  "text": "Across ten lakh schools, that's the first live view of whether children are truly nourished. On any phone, even without AI, for less than one child's daily meal budget.",
+  "en": "Across ten lakh schools, that's the first live view of whether children are truly nourished. On any phone, even without AI, for less than one child's daily meal budget.",
+  "dur": 10.63
+ },
+ "n_close": {
+  "role": "narrator",
+  "text": "Annapurna Voice. Every child's plate, accounted for, by voice.",
+  "en": "Annapurna Voice. Every child's plate, accounted for, by voice.",
+  "dur": 4.6
+ },
+ "t1": {
+  "role": "teacher",
+  "text": "बालवाटिका 15, पहली 24, दूसरी 26, तीसरी 21, चौथी 25, पांचवीं 22, छठी 24, सातवीं 20, आठवीं 21।",
+  "en": "Bal Vatika 15, class 1: 24, class 2: 26, class 3: 21, class 4: 25, class 5: 22, class 6: 24, class 7: 20, class 8: 21.",
+  "dur": 7.99
+ },
+ "t2": {
+  "role": "teacher",
+  "text": "नहीं, दूसरी में 25।",
+  "en": "No, class 2 is 25.",
+  "dur": 1.41
+ },
+ "t3": {
+  "role": "teacher",
+  "text": "हाँ।",
+  "en": "Yes.",
+  "dur": 0.42
+ },
+ "c1": {
+  "role": "cook",
+  "text": "आज क्या बनाना है?",
+  "en": "What are we cooking today?",
+  "dur": 1.41
+ },
+ "c3": {
+  "role": "cook",
+  "text": "दाल दो किलो ले लिया।",
+  "en": "Took two kilos of dal.",
+  "dur": 1.75
+ },
+ "c4": {
+  "role": "cook",
+  "text": "आधा भगोना चावल बचा।",
+  "en": "Half a pot of rice is left.",
+  "dur": 2.59
+ },
+ "c5": {
+  "role": "cook",
+  "text": "हाँ।",
+  "en": "Yes.",
+  "dur": 0.81
+ },
+ "p1a": {
+  "role": "parent",
+  "text": "दाल अच्छी थी, पर चावल थोड़ा कच्चा था।",
+  "en": "The dal was good, but the rice was a little undercooked.",
+  "dur": 2.59
+ },
+ "p1b": {
+  "role": "parent",
+  "text": "हाँ, पेट भर गया।",
+  "en": "Yes, he was full.",
+  "dur": 1.67
+ },
+ "ask": {
+  "role": "teacher",
+  "text": "आज बच्चों ने कितना खाया?",
+  "en": "How much did the children eat today?",
+  "dur": 1.18
+ },
+ "r_t1": {
+  "role": "annapurna",
+  "text": "टोटल 198 बच्चे हैं — प्राइमरी में 133 और अपर प्राइमरी में 65। क्या यह सही है?",
+  "en": "Total 198 children — 133 in primary and 65 in upper primary. Is that correct?",
+  "dur": 5.59
+ },
+ "r_t2": {
+  "role": "annapurna",
+  "text": "दूसरी क्लास में अब 25 बच्चे हैं, यानी टोटल 197 बच्चे। क्या यह सही है?",
+  "en": "Class 2 now has 25 children, so 197 in total. Is that correct?",
+  "dur": 5.38
+ },
+ "r_t3": {
+  "role": "annapurna",
+  "text": "हाजिरी सेव हो गई है। आज 197 बच्चों का खाना बनेगा, और कुक को सही मात्रा भेज दी गई है।",
+  "en": "Attendance saved. Meals for 197 children today — quantities sent to the cook.",
+  "dur": 6.06
+ },
+ "r_c1": {
+  "role": "annapurna",
+  "text": "आज 197 बच्चों का मेन्यू है: दाल-चावल और सब्ज़ी। कल पेरेंट्स ने खाना नमकीन बताया था, इसलिए आज नमक थोड़ा कम डालें। सबसे पहले चावल निकालिए — 23 किलो।",
+  "en": "Today's menu for 197 children: dal, rice and sabzi. Yesterday parents found it salty, so use a little less salt today. First, take out rice — 23 kg.",
+  "dur": 10.14
+ },
+ "r_c3": {
+  "role": "annapurna",
+  "text": "रुकिए, अरहर दाल कम है — 4 किलो 600 ग्राम चाहिए। इससे हर बच्चे को प्रोटीन कम मिलेगा, इसलिए पूरी मात्रा लीजिए।",
+  "en": "Wait, the arhar dal is short — 4 kg 600 g is needed. Every child will get less protein, so please take the full amount.",
+  "dur": 7.29
+ },
+ "r_c4": {
+  "role": "annapurna",
+  "text": "चावल आधा भगोना बचा है, यानी लगभग 4 किलो। क्या यह सही है?",
+  "en": "Half a pot of rice left — about 4 kg. Is that correct?",
+  "dur": 4.57
+ },
+ "r_c5": {
+  "role": "annapurna",
+  "text": "नोट कर लिया। बच्चों ने 95% खाना खाया, लेकिन हर बच्चे को सिर्फ़ 9.2 ग्राम प्रोटीन मिला — जो 12 ग्राम के नॉर्म से कम है।",
+  "en": "Noted. Children ate 95% of the meal, but each got only 9.2 g of protein — below the 12 g norm.",
+  "dur": 9.61
+ },
+ "r_call_greet": {
+  "role": "annapurna",
+  "text": "नमस्ते! मैं अन्नपूर्णा हूँ, स्कूल के मिड-डे मील से बात कर रही हूँ। आज स्कूल का मेन्यू था: दाल-चावल और सब्ज़ी। आपके बच्चे को खाना कैसा लगा?",
+  "en": "Hello! This is Annapurna, calling from the school mid-day meal. Today's menu was dal, rice and sabzi. How did your child like the food?",
+  "dur": 8.93
+ },
+ "r_p1a": {
+  "role": "annapurna",
+  "text": "समझ गई, चावल कच्चा था। मैं यह बात कल सुबह कुक तक पहुँचा दूँगी। क्या आज आपके बच्चे का पेट भर गया था?",
+  "en": "Understood — the rice was undercooked. I'll pass this to the cook tomorrow morning. Was your child full today?",
+  "dur": 6.35
+ },
+ "r_p1b": {
+  "role": "annapurna",
+  "text": "धन्यवाद! आपकी बात बिना नाम के स्कूल तक पहुँच गई है।",
+  "en": "Thank you! Your feedback has reached the school anonymously.",
+  "dur": 2.79
+ },
+ "r_ask": {
+  "role": "annapurna",
+  "text": "आज लगभग 95 % भोजन खाया गया।",
+  "en": "Today, children ate about 95% of their meal.",
+  "dur": 2.56
+ }
+}

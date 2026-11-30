@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+api/data/
+
+# node
+node_modules/
+web/dist/
+
+# misc
+.DS_Store
+*.log
+
+# local previews (voice samples, video renders)
+_preview/
+*.tsbuildinfo

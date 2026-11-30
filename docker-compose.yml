@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - path: .env
+        required: false # the app starts without any keys
+    volumes:
+      - annapurna-data:/data
+    restart: unless-stopped
+
+volumes:
+  annapurna-data:

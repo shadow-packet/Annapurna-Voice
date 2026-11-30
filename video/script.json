@@ -1,0 +1,143 @@
+{
+  "_about": "Annapurna Voice — 3-minute submission video. Narration: Rohan (Sarvam Bulbul v3, English). Demo voices: Aparna = Annapurna (assistant and calls), Simran = teacher, Kavya = cook, Ratan = parent. Hindi demo lines carry English subtitles.",
+  "narration": {
+    "n_hook": "Every school day, India serves a hot meal to eleven crore children, so that they grow up healthy.",
+    "n_questions": "Funds and grain reach every school. But no one can tell how much to cook, whether the children ate it, or whether it was safe.",
+    "n_plate": "And nutrition quietly drops. Halve the dal: the plate still looks full, but protein falls below what a growing child needs.",
+    "n_why": "Twenty four lakh cooks run these kitchens. Mostly women, hands always busy, across twenty two languages. Forms were never built for them. Voice is.",
+    "n_solution": "Annapurna Voice turns the kitchen's own voice into the record. Every number is confirmed, every ingredient is checked against the norm, and parents are heard at home.",
+    "n_teacher": "First, the teacher takes attendance, just by speaking. Fixing a mistake is one more sentence.",
+    "n_kitchen": "The moment she confirms, the cook gets exact quantities.",
+    "n_dal": "Now, watch what happens if she takes out less dal.",
+    "n_leftover": "After lunch, one sentence tells us how much the children really ate.",
+    "n_calls": "In the evening, Annapurna calls a few parents at random. Children tell the truth at home.",
+    "n_dash": "By night, the head teacher sees what happened, and exactly what to fix.",
+    "n_impact": "Across ten lakh schools, that's the first live view of whether children are truly nourished. On any phone, even without AI, for less than one child's daily meal budget.",
+    "n_close": "Annapurna Voice. Every child's plate, accounted for, by voice."
+  },
+  "lines": {
+    "t1": {
+      "role": "teacher",
+      "hi": "बालवाटिका 15, पहली 24, दूसरी 26, तीसरी 21, चौथी 25, पांचवीं 22, छठी 24, सातवीं 20, आठवीं 21।",
+      "en": "Bal Vatika 15, class 1: 24, class 2: 26, class 3: 21, class 4: 25, class 5: 22, class 6: 24, class 7: 20, class 8: 21."
+    },
+    "t2": {
+      "role": "teacher",
+      "hi": "नहीं, दूसरी में 25।",
+      "en": "No, class 2 is 25."
+    },
+    "t3": {
+      "role": "teacher",
+      "hi": "हाँ।",
+      "en": "Yes."
+    },
+    "c1": {
+      "role": "cook",
+      "hi": "आज क्या बनाना है?",
+      "en": "What are we cooking today?"
+    },
+    "c3": {
+      "role": "cook",
+      "hi": "दाल दो किलो ले लिया।",
+      "en": "Took two kilos of dal."
+    },
+    "c4": {
+      "role": "cook",
+      "hi": "आधा भगोना चावल बचा।",
+      "en": "Half a pot of rice is left."
+    },
+    "c5": {
+      "role": "cook",
+      "hi": "हाँ।",
+      "en": "Yes."
+    },
+    "p1a": {
+      "role": "parent",
+      "hi": "दाल अच्छी थी, पर चावल थोड़ा कच्चा था।",
+      "en": "The dal was good, but the rice was a little undercooked."
+    },
+    "p1b": {
+      "role": "parent",
+      "hi": "हाँ, पेट भर गया।",
+      "en": "Yes, he was full."
+    },
+    "ask": {
+      "role": "teacher",
+      "hi": "आज बच्चों ने कितना खाया?",
+      "en": "How much did the children eat today?"
+    }
+  },
+  "offcam": {
+    "cook_rest": [
+      "ले लिया",
+      "ले लिया",
+      "ले लिया",
+      "ले लिया"
+    ],
+    "tasting": "खाना चखा, स्वाद ठीक है",
+    "calls_fast": [
+      [
+        "बहुत बढ़िया था, बच्ची खुश थी",
+        "हाँ"
+      ],
+      [
+        "चावल कच्चा था",
+        "हाँ, भर गया"
+      ],
+      [
+        "खाना अच्छा था",
+        "हाँ"
+      ],
+      [
+        "ठीक था, पर थोड़ा कम मिला",
+        "नहीं, भूखा आया"
+      ]
+    ]
+  },
+  "cards": {
+    "title": {
+      "kicker": "PM POSHAN · mid-day meals",
+      "title": "Annapurna Voice",
+      "sub": "Every child's plate, accounted for — by voice."
+    },
+    "day": {
+      "kicker": "Live demo · real app, real parser",
+      "title": "One school. One day.",
+      "sub": "Government school, Rampur (demo) · 197 children"
+    },
+    "close": {
+      "kicker": "Built for every Indian language",
+      "title": "Annapurna Voice",
+      "sub": "Every child's plate, accounted for — by voice."
+    },
+    "hook": {
+      "intro": "1",
+      "kicker": "PM POSHAN · one of the world's largest school meal schemes",
+      "lead": "Every school day, India feeds<br><em>11 crore children</em>.",
+      "facts": "[[\"10 lakh+\", \"government schools\"], [\"\\u20b912,000 cr+\", \"spent every year\"], [\"1 hot meal\", \"per child, per day\"]]",
+      "ask": "But did they eat it — and was it <i>nourishing?</i>",
+      "t0": "0.7",
+      "step": "0.55",
+      "tq": "2.9"
+    },
+    "why": {
+      "kicker": "Who runs these kitchens",
+      "title": "Forms failed. Voice fits.",
+      "step": "1.3",
+      "stats": "[[24, \"lakh\", \"cooks, mostly women\"], [22, \"languages\", \"across India\"], [0, \"\", \"forms built for them\", 1]]"
+    }
+  },
+  "reply_en": {
+    "r_t1": "Total 198 children — 133 in primary and 65 in upper primary. Is that correct?",
+    "r_t2": "Class 2 now has 25 children, so 197 in total. Is that correct?",
+    "r_t3": "Attendance saved. Meals for 197 children today — quantities sent to the cook.",
+    "r_c1": "Today's menu for 197 children: dal, rice and sabzi. Yesterday parents found it salty, so use a little less salt today. First, take out rice — 23 kg.",
+    "r_c3": "Wait, the arhar dal is short — 4 kg 600 g is needed. Every child will get less protein, so please take the full amount.",
+    "r_c4": "Half a pot of rice left — about 4 kg. Is that correct?",
+    "r_c5": "Noted. Children ate 95% of the meal, but each got only 9.2 g of protein — below the 12 g norm.",
+    "r_call_greet": "Hello! This is Annapurna, calling from the school mid-day meal. Today's menu was dal, rice and sabzi. How did your child like the food?",
+    "r_p1a": "Understood — the rice was undercooked. I'll pass this to the cook tomorrow morning. Was your child full today?",
+    "r_p1b": "Thank you! Your feedback has reached the school anonymously.",
+    "r_ask": "Today, children ate about 95% of their meal."
+  }
+}

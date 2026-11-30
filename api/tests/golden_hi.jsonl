@@ -1,0 +1,78 @@
+{"id": "att-01", "role": "teacher", "text": "पहली 28, दूसरी 31, तीसरी 26", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31, "3": 26}}}
+{"id": "att-02", "role": "teacher", "text": "पहली में अट्ठाईस बच्चे, दूसरी में इकतीस", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31}}}
+{"id": "att-03", "role": "teacher", "text": "pehli 28 dusri 31 teesri 26 chauthi 30 paanchvi 25", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31, "3": 26, "4": 30, "5": 25}}}
+{"id": "att-04", "role": "teacher", "text": "आज छठी 33, सातवीं 29 और आठवीं 27 बच्चे आए", "expect": {"intent": "attendance", "classes": {"6": 33, "7": 29, "8": 27}}}
+{"id": "att-05", "role": "teacher", "text": "class 1 me 28, class 2 me 31", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31}}}
+{"id": "att-06", "role": "teacher", "text": "कक्षा 6 में 33 बच्चे हैं", "expect": {"intent": "attendance", "classes": {"6": 33}}}
+{"id": "att-07", "role": "teacher", "text": "first 28 second 31 third 26", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31, "3": 26}}}
+{"id": "att-08", "role": "teacher", "text": "बालवाटिका 22, पहली 30", "expect": {"intent": "attendance", "classes": {"0": 22, "1": 30}}}
+{"id": "att-09", "role": "teacher", "text": "प्राथमिक 140 उच्च प्राथमिक 95", "expect": {"intent": "attendance", "stage_totals": {"primary": 140, "upper": 95}}}
+{"id": "att-10", "role": "teacher", "text": "आज कुल 235 बच्चे हाज़िर हैं", "expect": {"intent": "attendance", "stage_totals": {"total": 235}}}
+{"id": "att-11", "role": "teacher", "text": "पहली कक्षा में छब्बीस", "expect": {"intent": "attendance", "classes": {"1": 26}}}
+{"id": "att-12", "role": "teacher", "text": "5वीं 25 6वीं 33", "expect": {"intent": "attendance", "classes": {"5": 25, "6": 33}}}
+{"id": "att-13", "role": "teacher", "text": "28 pehli mein aur 31 dusri mein", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31}}}
+{"id": "att-14", "role": "teacher", "text": "तीसरी में सैंतीस चौथी में बयालीस", "expect": {"intent": "attendance", "classes": {"3": 37, "4": 42}}}
+{"id": "att-15", "role": "teacher", "text": "upper primary ninety five, primary one hundred forty", "expect": {"intent": "attendance", "stage_totals": {"upper": 95, "primary": 140}}}
+{"id": "cor-01", "role": "teacher", "pending": "attendance", "text": "नहीं, दूसरी 25", "expect": {"intent": "correction", "classes": {"2": 25}}}
+{"id": "cor-02", "role": "teacher", "pending": "attendance", "text": "nahi 25", "expect": {"intent": "correction", "numbers": [25]}}
+{"id": "cor-03", "role": "teacher", "pending": "attendance", "text": "गलत है, तीसरी में 27", "expect": {"intent": "correction", "classes": {"3": 27}}}
+{"id": "cor-04", "role": "teacher", "pending": "attendance", "text": "और चौथी 30", "expect": {"intent": "attendance", "classes": {"4": 30}}}
+{"id": "cnf-01", "role": "teacher", "pending": "attendance", "text": "हाँ", "expect": {"intent": "confirm"}}
+{"id": "cnf-02", "role": "teacher", "pending": "attendance", "text": "हां जी बिल्कुल सही", "expect": {"intent": "confirm"}}
+{"id": "cnf-03", "role": "teacher", "pending": "attendance", "text": "yes correct", "expect": {"intent": "confirm"}}
+{"id": "cnf-04", "role": "teacher", "pending": "attendance", "text": "नहीं", "expect": {"intent": "deny"}}
+{"id": "cnf-05", "role": "cook", "pending": "receive", "text": "haan theek hai", "expect": {"intent": "confirm"}}
+{"id": "cnf-06", "role": "teacher", "pending": "attendance", "text": "नहीं जी गलत है", "expect": {"intent": "deny"}}
+{"id": "rcv-01", "role": "teacher", "text": "माल आया चावल 50 किलो", "expect": {"intent": "stock_receive", "item": "rice", "qty_kg": 50}}
+{"id": "rcv-02", "role": "teacher", "text": "aaj 20 kilo arhar dal aayi hai", "expect": {"intent": "stock_receive", "item": "turdal", "qty_kg": 20}}
+{"id": "rcv-03", "role": "cook", "text": "तेल 5 लीटर मिला", "expect": {"intent": "stock_receive", "item": "oil", "qty_kg": 5}}
+{"id": "rcv-04", "role": "teacher", "text": "moong dal pachchees kilo received", "expect": {"intent": "stock_receive", "item": "mungdal", "qty_kg": 25}}
+{"id": "rcv-05", "role": "teacher", "text": "सब्जी साढ़े सात किलो आई", "expect": {"intent": "stock_receive", "item": "veg", "qty_kg": 7.5}}
+{"id": "iss-01", "role": "cook", "text": "ले लिया", "expect": {"intent": "stock_issue"}}
+{"id": "iss-02", "role": "cook", "text": "चावल 7 किलो ले लिया", "expect": {"intent": "stock_issue", "item": "rice", "qty_kg": 7}}
+{"id": "iss-03", "role": "cook", "text": "sava saat kilo chawal liya", "expect": {"intent": "stock_issue", "item": "rice", "qty_kg": 7.25}}
+{"id": "iss-04", "role": "cook", "text": "दाल डेढ़ किलो ले ली", "pulse": "mungdal", "expect": {"intent": "stock_issue", "item": "mungdal", "qty_kg": 1.5}}
+{"id": "iss-05", "role": "cook", "text": "तेल 700 ग्राम लिया", "expect": {"intent": "stock_issue", "item": "oil", "qty_kg": 0.7}}
+{"id": "iss-06", "role": "cook", "text": "took the rice", "expect": {"intent": "stock_issue", "item": "rice"}}
+{"id": "pln-01", "role": "cook", "text": "आज क्या बनाना है", "expect": {"intent": "plan"}}
+{"id": "pln-02", "role": "cook", "text": "kitna chawal lena hai aaj", "expect": {"intent": "plan"}}
+{"id": "pln-03", "role": "cook", "text": "शुरू करो", "expect": {"intent": "plan"}}
+{"id": "nxt-01", "role": "cook", "text": "आगे क्या करना है", "expect": {"intent": "next_step"}}
+{"id": "nxt-02", "role": "cook", "text": "next", "expect": {"intent": "next_step"}}
+{"id": "nxt-03", "role": "cook", "text": "ab kya karu", "expect": {"intent": "next_step"}}
+{"id": "rep-01", "role": "cook", "text": "दोबारा बोलो", "expect": {"intent": "repeat"}}
+{"id": "rep-02", "role": "cook", "text": "phir se batao", "expect": {"intent": "repeat"}}
+{"id": "tst-01", "role": "teacher", "text": "खाना चखा, ठीक है", "expect": {"intent": "tasting", "tasting": "ok"}}
+{"id": "tst-02", "role": "teacher", "text": "chakh liya swad accha hai", "expect": {"intent": "tasting", "tasting": "ok"}}
+{"id": "tst-03", "role": "teacher", "text": "चखा, दाल थोड़ी नमकीन है", "expect": {"intent": "tasting", "tasting": "issue"}}
+{"id": "tst-04", "role": "teacher", "text": "चावल कच्चा है, चख के देखा", "expect": {"intent": "tasting", "tasting": "issue"}}
+{"id": "dng-01", "role": "teacher", "text": "दाल में कीड़ा है", "expect": {"intent": "tasting", "tasting": "hold", "danger": ["insect"]}}
+{"id": "dng-02", "role": "cook", "text": "sabzi se badbu aa rahi hai", "expect": {"intent": "tasting", "tasting": "hold", "danger": ["smell"]}}
+{"id": "dng-03", "role": "teacher", "text": "खाने में छिपकली गिरी", "expect": {"intent": "tasting", "tasting": "hold", "danger": ["lizard"]}}
+{"id": "dng-04", "role": "cook", "text": "दाल सड़ गई है", "expect": {"intent": "tasting", "tasting": "hold", "danger": ["rotten"]}}
+{"id": "dng-05", "role": "teacher", "text": "a child vomited after lunch", "expect": {"intent": "tasting", "tasting": "hold"}}
+{"id": "lft-01", "role": "cook", "text": "आधा भगोना चावल बचा", "expect": {"intent": "leftover", "dish": "rice", "qty": 0.5, "unit": "bhagona"}}
+{"id": "lft-02", "role": "cook", "text": "दो कटोरी दाल बची", "expect": {"intent": "leftover", "dish": "pulse", "qty": 2, "unit": "katori"}}
+{"id": "lft-03", "role": "cook", "text": "3 kilo khichdi bach gayi", "expect": {"intent": "leftover", "dish": "main", "qty_kg": 3}}
+{"id": "lft-04", "role": "cook", "text": "कुछ नहीं बचा, सब खत्म", "expect": {"intent": "leftover", "nothing_left": true}}
+{"id": "lft-05", "role": "teacher", "text": "dedh kilo rice left", "expect": {"intent": "leftover", "dish": "rice", "qty_kg": 1.5}}
+{"id": "lft-06", "role": "cook", "text": "पौना भगोना खिचड़ी बच गई", "expect": {"intent": "leftover", "dish": "main", "unit": "bhagona"}}
+{"id": "fb-01", "role": "parent", "text": "बच्चे ने बोला खाना अच्छा था", "expect": {"intent": "feedback", "sentiment": 1}}
+{"id": "fb-02", "role": "parent", "text": "दाल बहुत नमकीन थी", "expect": {"intent": "feedback", "dish": "pulse", "issues": ["salty"], "sentiment": -1}}
+{"id": "fb-03", "role": "parent", "text": "chawal kaccha tha aur thanda bhi", "expect": {"intent": "feedback", "dish": "rice", "issues": ["cold", "undercooked"], "sentiment": -1}}
+{"id": "fb-04", "role": "parent", "text": "खिचड़ी अच्छी थी पर कम मिली", "expect": {"intent": "feedback", "dish": "main", "issues": ["less_food"], "sentiment": 0}}
+{"id": "fb-05", "role": "parent", "text": "उसको खाना पसंद नहीं आया", "expect": {"intent": "feedback", "sentiment": -1}}
+{"id": "fb-06", "role": "parent", "text": "खाने के बाद पेट में दर्द हुआ", "expect": {"intent": "feedback", "danger": ["stomach"], "sentiment": -1}}
+{"id": "fb-07", "role": "parent", "text": "sabzi me namak kam tha", "expect": {"intent": "feedback", "dish": "veg", "issues": ["bland"]}}
+{"id": "fb-08", "role": "parent", "text": "the dal was too spicy", "expect": {"intent": "feedback", "dish": "pulse", "issues": ["spicy"], "sentiment": -1}}
+{"id": "fb-09", "role": "parent", "text": "बहुत बढ़िया था, मज़ा आया", "expect": {"intent": "feedback", "sentiment": 1}}
+{"id": "fb-10", "role": "parent", "text": "दाल पानी जैसी पतली थी", "expect": {"intent": "feedback", "dish": "pulse", "issues": ["watery"]}}
+{"id": "hg-01", "role": "parent", "stage": 2, "text": "हाँ पेट भर गया", "expect": {"intent": "hunger", "hungry": false}}
+{"id": "hg-02", "role": "parent", "stage": 2, "text": "नहीं, भूखा आया घर", "expect": {"intent": "hunger", "hungry": true}}
+{"id": "hg-03", "role": "parent", "stage": 2, "text": "thoda kam mila", "expect": {"intent": "hunger", "hungry": true}}
+{"id": "hg-04", "role": "parent", "stage": 2, "text": "haan ji", "expect": {"intent": "hunger", "hungry": false}}
+{"id": "ins-01", "role": "teacher", "text": "जांच हो गई, ठीक है", "expect": {"intent": "inspection", "tasting": "ok"}}
+{"id": "ins-02", "role": "teacher", "text": "कीड़ा था, खाना बदल दिया", "expect": {"intent": "inspection", "tasting": "replaced"}}
+{"id": "ins-03", "role": "cook", "text": "naya khana bana diya, purana phenk diya", "expect": {"intent": "inspection", "tasting": "replaced"}}
+{"id": "att-16", "role": "teacher", "text": "पहली 28, दूसरी 31, तीसरी 26।", "expect": {"intent": "attendance", "classes": {"1": 28, "2": 31, "3": 26}}}
+{"id": "rcv-06", "role": "teacher", "text": "चावल 50 किलो आया।", "expect": {"intent": "stock_receive", "item": "rice", "qty_kg": 50}}

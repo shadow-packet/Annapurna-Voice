@@ -1,0 +1,10 @@
+{
+  "name": "Annapurna Voice",
+  "short_name": "Annapurna",
+  "description": "School mid-day meals, run by voice.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f0ec",
+  "theme_color": "#1a1a1a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
